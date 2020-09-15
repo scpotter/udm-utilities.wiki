@@ -11,6 +11,11 @@ How to properly upgrade a container the Docker way (also the podman way):
     podman run -d ...[line from initial set it up]
 
 ## Adguard Home commands
+    podman pull adguard/adguardhome
+
+    podman stop adguardhome
+
+    podman rm adguardhome
 
     podman run -d --network dns --restart always  \
         --name adguardhome \
