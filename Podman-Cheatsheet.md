@@ -5,17 +5,17 @@ How to properly upgrade a container the Docker way (also the podman way):
 1. Start it back up
 
 ## Generic commands
-`podman pull [docker.io/path/to/application]`
-`podman stop [containername]`
-`podman rm [containername]
-podman run -d ...[line from initial set it up]`
+    podman pull [docker.io/path/to/application]
+    podman stop [containername]
+    podman rm [containername]
+    podman run -d ...[line from initial set it up]
 
 ## Adguard Home commands
 
-`podman run -d --network dns --restart always  \
-    --name adguardhome \
-    -v "/mnt/data/AdguardHome-Confdir/:/opt/adguardhome/conf/" \
-    -v "/mnt/data/AdguardHome-Workdir/:/opt/adguardhome/work/" \
-    --dns=127.0.0.1 --dns=1.1.1.1 \
-    --hostname adguardhome \
-    adguard/adguardhome:latest`
+    podman run -d --network dns --restart always  \
+        --name adguardhome \
+        -v "/mnt/data/AdguardHome-Confdir/:/opt/adguardhome/conf/" \
+        -v "/mnt/data/AdguardHome-Workdir/:/opt/adguardhome/work/" \
+        --dns=127.0.0.1 --dns=1.1.1.1 \
+        --hostname adguardhome \
+        adguard/adguardhome:latest`
