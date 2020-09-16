@@ -4,11 +4,19 @@ How to properly upgrade a container the Docker way (also the podman way):
 1. Remove old container
 1. Start it back up
 
-## Generic commands
+## Listing Pods
+    podman ps
+
+## Generic podman commands
     podman pull [docker.io/path/to/application]
+
     podman stop [containername]
+
     podman rm [containername]
+
     podman run -d ...[line from initial set it up]
+
+
 
 ## Adguard Home commands
     podman pull adguard/adguardhome
